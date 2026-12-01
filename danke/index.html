@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Du bist dabei! | Unternehmer-Freiheits-Challenge</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pd:#0A2228;--pm:#14383F;--cop:#DD7251;--copd:#C65F40;--soft:#F4B09A;--grey:#F5F6F6;--ink:#0B0D0C;--text:#3C4442}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:400 17px/1.6 Raleway,Arial,sans-serif;color:var(--text);background:var(--grey)}
+.hero{background:linear-gradient(135deg,var(--pd),var(--pm));color:rgba(255,255,255,.85);padding:56px 20px 48px;text-align:center}
+.hero img{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:block}
+.tag{display:inline-block;background:var(--cop);color:#fff;font-weight:700;font-size:14px;padding:6px 14px;border-radius:6px;margin-bottom:16px}
+h1{color:#fff;font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 12px}
+.wrap{max-width:760px;margin:-28px auto 0;padding:0 16px 56px}
+.card{background:#fff;border-radius:8px;padding:26px 24px;box-shadow:0 10px 30px rgba(10,34,40,.08);margin-bottom:18px}
+.card h2{margin:0 0 6px;color:var(--ink);font-size:22px}
+.step{font-weight:700;color:var(--copd);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 24px;background:var(--cop);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;margin-top:12px}
+.btn:hover{background:var(--copd)}
+.btn.alt{background:#25D366}.btn.alt:hover{background:#1da851}
+.days{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.days li{display:flex;justify-content:space-between;gap:12px;background:var(--grey);border-radius:6px;padding:10px 14px}
+.days b{color:var(--copd)}
+small,.small{font-size:14px;color:#6a7371}
+code{background:var(--grey);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}
+footer{text-align:center;font-size:13px;color:#6a7371;padding:0 16px 40px}
+@media(max-width:520px){.btn{width:100%}.days li{flex-direction:column;gap:0}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <img src="https://systeme.chris-wende.com/assets/img/logo-chris-wende.png" alt="Chris Wende">
+  <span class="tag">Zahlung erfolgreich</span>
+  <h1 id="hello">Du bist dabei!</h1>
+  <p>Willkommen zur Unternehmer-Freiheits-Challenge. Mach jetzt diese drei Schritte, dann bist du startklar.</p>
+</section>
+<main class="wrap">
+  <div class="card">
+    <span class="step">Schritt 1</span>
+    <h2>Tritt der WhatsApp-Gruppe bei</h2>
+    <p>Dort bekommst du jeden Tag die Erinnerung, Vorlagen und Antworten auf deine Fragen.</p>
+    <a class="btn alt" href="https://chat.whatsapp.com/Jvy8M0uIu2wEWSO1Ph6E3n">WhatsApp-Gruppe beitreten</a>
+  </div>
+  <div class="card">
+    <span class="step">Schritt 2</span>
+    <h2>Trag dir die fünf Abende ein</h2>
+    <p>Jeweils 19:00 bis 19:45 Uhr, live auf Zoom. Ein Link für alle Termine.</p>
+    <ul class="days">
+      <li><b>Tag 1 · Diagnose</b><span>Mo, 18. Januar 2027</span></li>
+      <li><b>Tag 2 · Befreien</b><span>Di, 19. Januar 2027</span></li>
+      <li><b>Tag 3 · Befähigen</b><span>Mi, 20. Januar 2027</span></li>
+      <li><b>Tag 4 · Leistung</b><span>Do, 21. Januar 2027</span></li>
+      <li><b>Tag 5 · Freiheit</b><span>Fr, 22. Januar 2027</span></li>
+    </ul>
+  </div>
+  <div class="card">
+    <span class="step">Schritt 3</span>
+    <h2>Speichere deinen Zoom-Link</h2>
+    <p>Mit diesem Link kommst du an allen fünf Abenden in den Live-Call. Du landest zuerst im Warteraum und wirst dann zugelassen.</p>
+    <a class="btn" href="https://us02web.zoom.us/j/86201730804?pwd=0ceItcYkemjZbieorbm8FU23MDSuac.1">Zoom-Link öffnen</a>
+    <p class="small">Meeting-ID: 862 0173 0804</p>
+  </div>
+  <div class="card">
+    <h2>Alles noch einmal schriftlich</h2>
+    <p>Du bekommst gleich eine E-Mail von CopeCart mit deiner Rechnung und den Teilnahme-Infos als PDF. Darin stehen Zoom-Link, WhatsApp-Gruppe und alle Termine. Schau im Zweifel auch im Spam-Ordner nach.</p>
+    <p class="small">Fragen? Schreib an info@chris-wende.com</p>
+  </div>
+</main>
+<footer>
+  Die Abbuchung erfolgt durch CopeCart.<br>
+  Wende High Performance Consulting GmbH · Markgrafenstraße 2 · 04109 Leipzig
+</footer>
+<script>
+{
+  const n = new URLSearchParams(location.search).get("first_name");
+  if (n && n.trim()) document.getElementById("hello").textContent = "Du bist dabei, " + n.trim().slice(0,40) + "!";
+}
+</script>
+</body>
+</html>
