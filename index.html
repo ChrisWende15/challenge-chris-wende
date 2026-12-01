@@ -97,6 +97,16 @@ header{position:sticky;top:0;z-index:20;background:rgba(10,34,40,.97);backdrop-f
 .stat b{display:block;font-size:clamp(24px,3vw,32px);color:var(--ink);line-height:1.1}
 .stat span{font-size:14px}
 
+/* Kundenstimmen */
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.quote{margin:0;background:#fff;border-radius:6px;padding:26px 24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 24px rgba(10,34,40,.06)}
+.quote blockquote{margin:0;font-size:18px;line-height:1.5;color:var(--ink);font-weight:500}
+.quote .res{margin:0;font-size:15px;color:var(--text)}
+.quote figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:14px}
+.quote figcaption b{display:block;color:var(--ink);font-size:15px}
+.ini{flex:none;width:44px;height:44px;border-radius:50%;background:var(--petrol);color:#fff;display:grid;place-items:center;font-weight:700}
+@media (max-width:860px){.quotes{grid-template-columns:minmax(0,1fr)}}
+
 /* Wertstapel */
 .value-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:start}
 .calc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:6px;padding:22px;margin-top:24px}
@@ -258,6 +268,29 @@ footer a:first-child{margin-left:0}
         <div class="stat"><b>Autor</b><span>eigenes Buch seit 2024</span></div>
         <div class="stat"><b>BAFA</b><span>zertifizierter Berater</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band grey" id="stimmen">
+  <div class="wrap">
+    <h2 class="center">Was Kunden über die Zusammenarbeit sagen</h2>
+    <div class="quotes">
+      <figure class="quote">
+        <blockquote>„Ich fühle mich entspannter und habe viel mehr Zeit für die Familie.“</blockquote>
+        <p class="res">Ergebnis: 4-Tage-Woche, gibt Aufgaben problemlos ab und hat seinen Umsatz trotz weniger Arbeit um ein Drittel gesteigert.</p>
+        <figcaption><span class="ini" aria-hidden="true">SF</span><span><b>Sebastian Fritz</b>Selbstständiger Finanzberater</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>„Die Zusammenarbeit mit Chris war die beste Entscheidung meines Lebens. Ich habe gelernt, meinen Tag besser zu strukturieren, Energie zu tanken und nicht alles alleine machen zu müssen.“</blockquote>
+        <p class="res">Ergebnis: Das Team arbeitet strukturierter und entspannter, Aufgaben werden gezielter verteilt.</p>
+        <figcaption><span class="ini" aria-hidden="true">PP</span><span><b>Pflegedienst Petermann GmbH</b>Führungsteam</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>„Ich kann die Zusammenarbeit mit Chris jedem empfehlen, der Hilfe bei Selbstführung, Struktur und Zielumsetzung benötigt.“</blockquote>
+        <p class="res">Ergebnis: Mehr Energie, effektivere Zeitnutzung und Fokus auf die wesentlichen Aufgaben.</p>
+        <figcaption><span class="ini" aria-hidden="true">LB</span><span><b>Lydia Biehl</b>Geschäftsführerin, Hilfe im Alltag</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
